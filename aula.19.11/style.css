@@ -1,0 +1,40 @@
+*{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+header{
+    background-color: rgb(159, 253, 253);
+    height: 10vh;
+    width: auto;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+main{
+    background-color: rgb(182, 242, 250);
+    height: 60vh;
+    width: auto;
+    justify-content: space-evenly;
+    align-items: center;
+    display: flex;
+}
+footer{
+    background-color: rgb(159, 253, 253);
+    height: 20vh;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+input{
+    width: 21vw;
+    height: 5vh;
+    border-style: inherit;
+}
+button{
+    width: 10vw;
+    height: 5vh;
+    border-style: inherit;
+}
